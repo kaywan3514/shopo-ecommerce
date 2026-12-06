@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "NODE_OPTIONS='--max_old_space_size=460' next build",
+    "start": "next start -H 0.0.0.0 -p $PORT",
     "lint": "eslint",
     "test": "jest",
     "test:watch": "jest --watch"
