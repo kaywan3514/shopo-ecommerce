@@ -157,7 +157,7 @@ export default async function Home() {
 
           <div className="absolute top-[503px] left-1/2 -translate-x-1/2 w-[390px] h-[448px] z-0">
             <Image
-              src="/images/Rectangle2.png"
+              src="/images/Rectangle 2.png"
               alt="Hero Mobile"
               fill
               className="object-contain object-bottom"
