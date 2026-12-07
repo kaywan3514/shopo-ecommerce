@@ -1,6 +1,6 @@
 // ! به گوگل میگن سایت ما چه صفحاتی و کدوم هارو ایندکس کنه ::: sitemap __ robots ::
 import { MetadataRoute } from "next";
-
+export const dynamic = 'force-static'
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {

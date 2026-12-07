@@ -1,7 +1,7 @@
 // *شناسنامه اپ :
 // ! این فایل به سیستم عامل گوشی میگه که اپ شما چه نامی داره و چه ایکونی داره و چگونه باز میشه : 
 import type { MetadataRoute } from "next";
-
+export const dynamic = 'force-static'
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "SHOP.CO - Modern E-Commerce",

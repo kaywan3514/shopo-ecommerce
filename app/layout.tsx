@@ -8,7 +8,6 @@ import NextTopLoader from "nextjs-toploader";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import MiniCart from "@/components/MiniCart";
 import { Hydration } from "@/components/Hydration";
-import SWRegister from "./sw-register";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
@@ -50,7 +49,6 @@ export default function RootLayout({
             }}
           />
         </ThemeProvider>
-        <SWRegister />
       </body>
     </html>
   );
