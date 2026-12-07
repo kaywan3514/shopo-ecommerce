@@ -23,6 +23,11 @@ export default function RootLayout({
   return (
     // 👇 suppressHydrationWarning حتما باید باشه تا تم بدون پرش لود بشه
     <html lang="en" suppressHydrationWarning>
+      <script
+        dangerouslySetInnerHTML={{
+          __html: "window.name = window.name || function(f){return f};var name = window.__name;",
+        }}
+      />
       <body
         className={`${inter.className} bg-white dark:bg-[#0A0A0A] text-black dark:text-white antialiased overflow-x-hidden transition-colors duration-300`}
       >
