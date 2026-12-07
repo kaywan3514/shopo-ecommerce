@@ -66,8 +66,8 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 initOpenNextCloudflareForDev();
 const withPWA = withPWAInit({
   dest: "public",
-  disable: process.env.NODE_ENV === "development",
-  // disable: true,
+  // disable: process.env.NODE_ENV === "development",
+  disable: true,
   register: true,
   workboxOptions: {
     skipWaiting: true,
