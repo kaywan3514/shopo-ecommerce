@@ -4,7 +4,7 @@
 A fully responsive, modern e-commerce application built with Next.js 15, TypeScript, Tailwind CSS, and Supabase. This project replicates a high-fidelity Figma design and includes real-world e-commerce features.
 
 ## 🔗 Live Demo
-👉 [View Live Project](https://YOUR-VERCEL-LINK-HERE.vercel.app) *(Link will be added after deployment)*
+👉 [View Live Project](https://shopo-ecommerce.kaywanmaleki3514.workers.dev) 
 
 ## ✨ Key Features
 - **Complete Shopping Flow:** Product listing, advanced filtering, search, and detail pages.
